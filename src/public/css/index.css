@@ -1,0 +1,137 @@
+/* index.css */
+
+.todo__content {
+  background: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* 中央寄り */
+  padding-top: 50px;
+}
+
+.todo__title {
+  width: 90%;          /* カードと同じ幅にする */
+  max-width: 800px; 
+  margin-bottom: 10px; 
+}
+
+.todo__title h2 {
+  font-weight: bold;
+  font-size: 24px;
+  text-align: left;
+}
+
+
+.todo__card {
+  width: 90%;
+  max-width: 800px; /* 線を長く見せるために少し幅を広げました */
+}
+
+.create-form,
+.search-form {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 20px;
+  gap: 20px;
+}
+
+.create-form__item,
+.search-form__item{
+  display: flex;
+  flex: 1; /* ボタン以外の残りの幅をすべて使う */
+  gap: 10px; /* 入力欄とセレクトボックスの間の隙間 */
+}
+
+.create-form__item-input,
+.search-form__item-input {
+  flex: 2; /* 入力欄を長くする */
+  padding: 10px;
+  height: 40px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+}
+
+.create-form__item-select,
+.search-form__item-select {
+  flex: 1; /* セレクトボックスを少し短くする */
+  padding: 10px;
+  height: 40px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+.create-form__button-submit {
+  background: #000;
+  color: #fff;
+  padding: 10px 25px;
+  font-weight: bold;
+}
+
+/* テーブル全体のレイアウト */
+.todo-table__inner {
+  width: 100%;
+  border-collapse: collapse; /* 線を隙間なく引く設定 */
+}
+
+/* ★見出しを左寄せ */
+.todo-table__header {
+  text-align: left;
+  padding: 10px;
+  font-weight: bold;
+}
+
+/* ★ボタンより長いグレーの線を引く */
+.todo-table__row {
+  border-bottom: 1px solid #ccc;
+}
+
+.todo-table__item {
+  padding: 15px 10px;
+}
+
+/* 更新ボタン：青 */
+.update-form__button-submit {
+  background: #0000ff;
+  color: #fff;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/* 削除ボタン：赤 */
+.delete-form__button-submit {
+  background: #ff0000;
+  color: #fff;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/* 編集用入力欄 */
+.update-form__item-input {
+  border: none;
+  width: 100%;
+  padding: 5px;
+  background: transparent;
+}
+
+
+.todo-table__category {
+  color: #333;
+  font-size: 14px;
+}
+
+
+
+.search-form__button-submit {
+  background: #fff;
+  color: #000;
+  border: 1px solid #000; /* 白背景に黒枠のボタン */
+  padding: 10px 25px;
+  font-weight: bold;
+  cursor: pointer;
+} 
