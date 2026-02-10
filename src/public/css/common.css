@@ -1,0 +1,70 @@
+/* 全体の余白をリセット（隙間をなくす） */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  background: #000 !important; /* 絶対に黒にする */
+  width: 100%;
+}
+
+.header__inner {
+  margin: 0 auto;
+  padding: 20px 15px;
+  max-width: 1230px;
+}
+
+.header__logo {
+  color: #fff !important; /* 絶対に白にする */
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+/* 成功メッセージ：端から端まで・上隙間なし・左寄せ */
+.alert__success {
+  background-color: #d1e7dd !important; /* 絶対に薄緑にする */
+  color: #0f5132;
+  padding: 10px 30px;
+  width: 100%;
+  text-align: left;
+  font-size: 14px;
+  display: block;
+  box-sizing: border-box;
+  line-height: 1.5;
+}
+
+/* エラーメッセージ（赤） */
+.alert__danger {
+  background-color: #f8d7da; /* 背景薄い赤 */
+  color: #842029;           /* 文字濃い赤 */
+  display: block;
+  padding: 10px 30px;
+  width: 100%;
+  text-align: left;
+  box-sizing: border-box;
+  font-size: 14px;
+  line-height: 1.5;
+
+}
+
+.alert__danger ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+
+
+/* common.css に追加 */
+.header__inner {
+  display: flex;
+  justify-content: space-between; /* ロゴとナビを両端に分ける */
+  align-items: center;
+}
+
+.header-nav__link {
+  color: #fff;
+  text-decoration: none;
+}
